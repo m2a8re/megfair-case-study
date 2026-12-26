@@ -1,3 +1,10 @@
+<p align="center">
+<a href="https://mariam-salem.vercel.app/#megfair"><img src="https://img.shields.io/badge/Portfolio-17386F?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://github.com/m2a8re"><img src="https://img.shields.io/badge/GitHub%20profile-2B55AB?style=for-the-badge" alt="GitHub profile"></a>
+<a href="https://github.com/m2a8re/case-studies"><img src="https://img.shields.io/badge/All%20case%20studies-4C9A2A?style=for-the-badge" alt="All case studies"></a>
+<a href="https://www.linkedin.com/in/mariam-salem-uix"><img src="https://img.shields.io/badge/LinkedIn-2B55AB?style=for-the-badge" alt="LinkedIn"></a>
+</p>
+
 # MEGFAIR 2.0
 
 **A 328% surge in registrations, from 350 to 1,500+.** The career fair of the Faculty of Computers and Information in Mansoura, which became the faculty's official, recognised professional career fair.
